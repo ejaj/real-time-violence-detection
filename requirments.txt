@@ -1,0 +1,33 @@
+# Core ML
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+
+# Video & image processing
+opencv-python==4.9.0.80
+pillow==10.2.0
+
+# Math & utilities
+numpy==1.26.4
+scipy==1.12.0
+
+# Visualization & debugging
+matplotlib==3.8.2
+seaborn==0.13.1
+tqdm==4.66.2
+
+# Torch models (optional but recommended)
+timm==0.9.16
+
+# Jupyter notebooks
+jupyter==1.0.0
+notebook==7.1.0
+
+# Logging & metrics
+tensorboard==2.15.0
+
+# Optional: video reading support
+decord==0.6.0
+
+# Optional: YAML configs for training
+pyyaml==6.0.1
