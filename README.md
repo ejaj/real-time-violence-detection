@@ -9,12 +9,12 @@ At the current stage, **only the notebook-based experiments and prototyping are 
 
 ## Project Overview
 
-This project explores real-time violence detection using:
+The objective of this project is to explore and develop a real-time violence detection system using:
 - RGB-based visual features
 - Motion-based features
-- Feature fusion strategies
+- Feature fusion techniques
 
-The focus is currently on experimentation and analysis rather than production deployment.
+The current work emphasizes experimentation and analysis rather than production readiness.
 
 ---
 
@@ -28,7 +28,7 @@ The focus is currently on experimentation and analysis rather than production de
 - Preliminary evaluation and analysis
 
 ### In Progress / Planned
-- Refactoring notebook code into modular Python components
+- Refactoring notebook code into reusable Python modules
 - Training and evaluation scripts
 - Dataset and transform standardization
 - Fusion pipeline finalization
@@ -44,7 +44,7 @@ The focus is currently on experimentation and analysis rather than production de
 
 This project uses the **RWF-2000** violence detection dataset.
 
-**Download link:**  
+**Download:**  
 https://www.kaggle.com/datasets/vulamnguyen/rwf2000
 
 **Reference paper:**  
@@ -58,7 +58,16 @@ After downloading:
 Please comply with the dataset’s license and usage terms.
 
 ---
+## Clone Repository
 
+Clone the project using SSH:
+
+```bash
+git clone git@github.com:ejaj/real-time-violence-detection.git
+cd real-time-violence-detection
+```
+
+---
 ## Environment Setup
 
 ### Ubuntu / Linux
