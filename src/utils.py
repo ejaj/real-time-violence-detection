@@ -6,6 +6,14 @@ import numpy as np
 # supported video extensions
 VIDEO_EXTS = ["*.mp4", "*.MP4", "*.avi", "*.AVI", "*.mkv", "*.MOV", "*.mov"]
 
+def seed_everything(seed: int = 42):
+    """Fix all random seeds for reproducibility."""
+    import random, torch
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    torch.cuda.manual_seed_all(seed)
+    
 def get_videos(folder: Path):
     """Return list of video paths inside folder (any supported extension)."""
     vids = []

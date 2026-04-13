@@ -1,0 +1,32 @@
+# configs/train_motion.yaml
+# Motion stream training configuration
+
+data:
+  root_dir: "data/RWF-2000"
+  clip_len: 16
+  resize: [224, 224]
+  num_workers: 4
+
+model:
+  name: "resnet18_tsm"
+  num_classes: 2
+  pretrained: true
+  segments: 16          # number of temporal segments for TSM
+
+training:
+  epochs: 30
+  batch_size: 8
+  optimizer: "adamw"
+  lr: 0.0003
+  weight_decay: 0.0001
+  scheduler: "cosine"
+  eta_min: 0.000001
+
+checkpoint:
+  save_dir: "results/checkpoints/motion"
+  best_model: "best_motion.pth"
+  last_model: "last_motion.pth"
+
+logging:
+  log_dir: "results/logs/motion"
+  log_file: "train_motion.log"

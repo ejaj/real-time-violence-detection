@@ -1,0 +1,31 @@
+# configs/train_rgb.yaml
+# RGB stream training configuration — S3D backbone
+
+data:
+  root_dir: "data/RWF-2000"
+  clip_len: 16
+  resize: [224, 224]
+  num_workers: 4
+
+model:
+  name: "s3d"
+  num_classes: 2
+  pretrained: true
+
+training:
+  epochs: 30
+  batch_size: 8
+  optimizer: "adamw"
+  lr: 0.0003
+  weight_decay: 0.0001
+  scheduler: "cosine"
+  eta_min: 0.000001
+
+checkpoint:
+  save_dir: "results/checkpoints/rgb"
+  best_model: "best_rgb.pth"
+  last_model: "last_rgb.pth"
+
+logging:
+  log_dir: "results/logs/rgb"
+  log_file: "train_rgb.log"
